@@ -78,7 +78,7 @@ function drawRain() {
 
         if (drop.y > H + drop.length * 14) {
             drop.y = -Math.random() * 300;
-            drop.speed = 1 + Math.random() * 2;
+            drop.speed = 1 + Math.random() * 5;
             drop.firstWave = false;
 }
     });

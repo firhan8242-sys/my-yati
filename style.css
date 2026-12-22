@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #030008;
+    font-family: Arial, sans-serif;
+}
+
+#galaxy {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.final-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffb4df;
+    font-size: clamp(15px, 3vw, 25px);
+    font-weight: bold;
+    font-style: italic;
+    white-space: nowrap;
+    text-shadow:
+        0 0 8px #ff168c,
+        0 0 20px #ff168c,
+        0 0 40px #ff168c;
+    opacity: 0;
+    transition: opacity 2s ease;
+    pointer-events: none;
+}
+
+.final-message span {
+    color: #ff398f;
+}
+
+.final-message.show {
+    opacity: 1;
+}
